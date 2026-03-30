@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Vue.js Model - View - Controller Example</title>
+	<script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.js"></script>
+</head>
+<body>
+	<div id="myApp">
+		<h1>{{ message1 }}</h1>
+		<p>{{ message2 }}</p>
+	</div>
+	<script>
+		/* global Vue */
+		// a Vue object connects to an html element 
+		// and enables reactive integration as the MVC view
+		var app = new Vue(
+			{
+				el: '#myApp', // el defines the html element by a selector
+				data: {
+					message1: "Hello MVC",
+					message2: "Welcome to the world of reactive web apps"
+				} // data holds a data model that view can reactively display
+			}
+		);
+	</script>
+</body>
+</html>
